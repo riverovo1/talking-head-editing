@@ -1,0 +1,4 @@
+interface:
+  display_name: "真人口播剪辑"
+  short_description: "拆解参考视频，从原声制作真人口播、产品路演与动效，并逐段复核交付"
+  default_prompt: "使用 $talking-head-editing，根据我的原片和参考视频剪一段样片，核对口播、字幕、画面和断音后再推进后续。"
