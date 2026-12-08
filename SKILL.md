@@ -22,3 +22,4 @@ description: 剪辑用户提供的真人口播、产品讲解和创业路演。�
 - 用户要求浏览抖音或提供参考链接时，使用可用的 `ego-browser`。遵循其浏览器操作指引。
 - HyperFrames 工程按 `hyperframes` 工作流渲染。需精确编排动效时参考 `gsap-timeline`。局部音频修复可用 FFmpeg 直接复用画轨。
 - 用户指定 Hallmark 或现有项目已用其迭代时沿用它。需要改善新场景层级时可结合可用的 `finesse-ui` 检查排版和视觉密度。需要新照片式配图时调用 `imagegen` 或使用用户授权的现有素材。
+- 旁白驱动的竖屏动画短片，复用 [短视频动画、字幕与声音](references/short-form-animation.md) 中的动作验证、字幕、品牌动效和混音流程。
